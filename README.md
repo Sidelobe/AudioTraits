@@ -95,9 +95,6 @@ struct HasOddNumberOfSamples
 
 ![](https://img.shields.io/badge/branch-main-blue)
 [![Build & Test AudioTraits](https://github.com/Sidelobe/AudioTraits/actions/workflows/workflow.yml/badge.svg)](https://github.com/Sidelobe/AudioTraits/actions/workflows/workflow.yml)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-![](https://img.shields.io/badge/branch-develop-blue)
-[![Build & Test AudioTraits](https://github.com/Sidelobe/AudioTraits/actions/workflows/workflow.yml/badge.svg?branch=develop)](https://github.com/Sidelobe/AudioTraits/actions/workflows/workflow.yml)
 
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Sidelobe_AudioTraits&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Sidelobe_MemorySentinel)
 
